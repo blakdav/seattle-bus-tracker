@@ -38,6 +38,10 @@ networks:
 
 Get a free key by emailing `oba_api_key@soundtransit.org`. Add it in the Settings tab — saved server-side at `/data/config.json`.
 
+## Arrivals API
+
+`GET /api/arrivals?group=work+home` returns the next hour of buses for a saved group, soonest first, with its route filters applied. `group` is a group's id, or words from its name in order. Times are Unix milliseconds; `live` is false when only the schedule is known. For status bars, displays and scripts; the API key stays on the server.
+
 ## Data files
 
 - `stops.json` — stop library
